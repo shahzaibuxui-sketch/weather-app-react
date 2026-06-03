@@ -1,10 +1,10 @@
 import { useState, useCallback, useEffect } from 'react';
 import './App.css';
-import SearchBar from './components/SearchBar';
-import WeatherCard from './components/WeatherCard';
-import Forecast from './components/Forecast';
-import LoadingSpinner from './components/LoadingSpinner';
-import ErrorMessage from './components/ErrorMessage';
+import SearchBar from './Components/SearchBar';
+import WeatherCard from './Components/WeatherCard';
+import Forecast from './Components/Forecast';
+import LoadingSpinner from './Components/LoadingSpinner';
+import ErrorMessage from './Components/ErrorMessage';
 import { useWeather } from './hooks/useWeather';
 import { getWeatherBackground, addToSearchHistory } from './utils/weatherUtils';
 
